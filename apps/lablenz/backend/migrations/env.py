@@ -8,7 +8,7 @@ from alembic import context
 
 # Must import all models so SQLModel registers their tables in metadata.
 # Add each new model module here. (Users and facilities live in apps/identity.)
-
+import app.terminology.models # noqa: F401
 load_dotenv()
 
 config = context.config
